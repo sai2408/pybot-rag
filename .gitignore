@@ -1,0 +1,20 @@
+# Environment
+.env
+
+# Vector store (auto-generated, can be large)
+vector_store/
+
+# Your personal PDFs/notes — don't commit copyrighted material
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# Virtual environment
+venv/
+.venv/
+env/
